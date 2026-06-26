@@ -74,3 +74,4 @@ export default defineConfig([
 
 ```
 # sqr-tube-player
+# sqr-tube-player
